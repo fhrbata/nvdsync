@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "78D92D58-AB93-4215-B827-6C1CD6FF9FD4", "criteria": "cpe:2.3:a:gitlab:gitlab:*:*:*:*:community:*:*:*", "versionStartIncluding": "19.1.0", "versionEndExcluding": "19.3.9", "lastModified": "2026-12-08T03:00:00.420", "cpeLastModified": "2026-12-07T16:51:29.413", "created": "2026-12-07T16:51:29.413", "status": "Inactive"}}

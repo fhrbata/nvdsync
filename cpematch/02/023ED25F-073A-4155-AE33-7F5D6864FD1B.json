@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "023ED25F-073A-4155-AE33-7F5D6864FD1B", "criteria": "cpe:2.3:a:microsoft:asp.net_core:*:*:*:*:*:*:*:*", "versionStartIncluding": "9.0.0", "versionEndExcluding": "9.0.23", "lastModified": "2026-12-08T03:00:00.420", "cpeLastModified": "2026-12-07T16:06:19.223", "created": "2026-12-07T16:06:19.223", "status": "Inactive"}}
