@@ -1,0 +1,1 @@
+{"matchString": {"matchCriteriaId": "709C777E-5B4D-47A2-B7CF-2F5A201DE775", "criteria": "cpe:2.3:a:arangodb:arangodb:*:*:*:*:*:*:*:*", "versionStartIncluding": "3.12.4", "versionEndExcluding": "3.12.13", "lastModified": "2027-01-02T10:14:52.663", "cpeLastModified": "2027-01-02T10:14:52.663", "created": "2027-01-02T10:14:52.663", "status": "Active"}}
